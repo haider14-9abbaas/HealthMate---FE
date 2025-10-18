@@ -29,16 +29,16 @@ const Login = () => {
     <div className="min-h-screen bg-gradient-to-br from-blue-50 to-emerald-50 dark:from-slate-900 dark:to-slate-800">
       <Navbar />
       
-      <div className="container mx-auto px-4 py-16 flex items-center justify-center">
+      <div className="container flex items-center justify-center px-4 py-16 mx-auto">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5 }}
           className="w-full max-w-md"
         >
-          <div className=" mt-8 glass rounded-2xl p-8 shadow-xl">
-            <div className="text-center mb-8">
-              <h1 className="text-3xl font-bold text-slate-900 dark:text-white mb-2">
+          <div className="p-8 mt-8 shadow-xl  glass rounded-2xl">
+            <div className="mb-8 text-center">
+              <h1 className="mb-2 text-3xl font-bold text-slate-900 dark:text-white">
                 Welcome Back
               </h1>
               <p className="text-slate-600 dark:text-slate-300">
@@ -68,7 +68,7 @@ const Login = () => {
                   />
                   <button
                     type="button"
-                    className="absolute right-3 top-1/2 transform -translate-y-1/2 text-slate-400 hover:text-slate-600 dark:hover:text-slate-300"
+                    className="absolute transform -translate-y-1/2 right-3 top-1/2 text-slate-400 hover:text-slate-600 dark:hover:text-slate-300"
                     onClick={() => setShowPassword(!showPassword)}
                   >
                     {showPassword ? <FiEyeOff /> : <FiEye />}
@@ -79,7 +79,7 @@ const Login = () => {
                   <label className="flex items-center text-sm text-slate-600 dark:text-slate-300">
                     <input
                       type="checkbox"
-                      className="rounded border-slate-300 text-blue-600 focus:ring-blue-500 dark:bg-slate-800 dark:border-slate-600"
+                      className="text-blue-600 rounded border-slate-300 focus:ring-blue-500 dark:bg-slate-800 dark:border-slate-600"
                     />
                     <span className="ml-2">Remember me</span>
                   </label>
@@ -106,7 +106,7 @@ const Login = () => {
                 Don't have an account?{' '}
                 <Link
                   to="/signup"
-                  className="text-blue-600 hover:text-blue-500 dark:text-blue-400 dark:hover:text-blue-300 font-medium"
+                  className="font-medium text-blue-600 hover:text-blue-500 dark:text-blue-400 dark:hover:text-blue-300"
                 >
                   Sign up
                 </Link>

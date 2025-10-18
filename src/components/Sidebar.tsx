@@ -22,13 +22,12 @@ const Sidebar = () => {
     { name: 'Upload Report', icon: FiUpload, path: '/upload' },
     { name: 'Reports', icon: FiFileText, path: '/reports' },
     { name: 'Timeline', icon: FiClock, path: '/timeline' },
-    { name: 'Profile', icon: FiUser, path: '/profile' },
   ];
 
   return (
     <>
       {/* Mobile bottom navigation */}
-      <div className="md:hidden fixed bottom-0 left-0 right-0 bg-white dark:bg-slate-900 border-t border-slate-200 dark:border-slate-700 z-40">
+      <div className="fixed bottom-0 left-0 right-0 z-40 bg-white border-t md:hidden dark:bg-slate-900 border-slate-200 dark:border-slate-700">
         <div className="flex justify-around py-3">
           {menuItems.map((item) => (
             <Link
@@ -40,7 +39,7 @@ const Sidebar = () => {
                   : 'text-slate-500 dark:text-slate-400'
               }`}
             >
-              <item.icon className="text-xl mb-1" />
+              <item.icon className="mb-1 text-xl" />
               <span className="text-xs">{item.name}</span>
             </Link>
           ))}
@@ -51,11 +50,11 @@ const Sidebar = () => {
       <motion.div
         initial={false}
         animate={{ width: isCollapsed ? 80 : 256 }}
-        className="hidden md:flex flex-col h-screen bg-white dark:bg-slate-900 border-r border-slate-200 dark:border-slate-700 fixed left-0 top-0 z-30 pt-16"
+        className="fixed top-0 left-0 z-30 flex-col hidden h-screen pt-16 bg-white border-r md:flex dark:bg-slate-900 border-slate-200 dark:border-slate-700"
       >
         <button
           onClick={() => setIsCollapsed(!isCollapsed)}
-          className="absolute -right-3 top-20 bg-white dark:bg-slate-800 rounded-full p-1 border border-slate-200 dark:border-slate-700 shadow-md"
+          className="absolute p-1 bg-white border rounded-full shadow-md -right-3 top-20 dark:bg-slate-800 border-slate-200 dark:border-slate-700"
         >
           {isCollapsed ? (
             <FiMenu className="text-slate-600 dark:text-slate-300" />
@@ -64,8 +63,8 @@ const Sidebar = () => {
           )}
         </button>
 
-        <div className="flex-1 overflow-y-auto py-6">
-          <div className="space-y-1 px-3">
+        <div className="flex-1 py-6 overflow-y-auto">
+          <div className="px-3 space-y-1">
             {menuItems.map((item) => (
               <Link
                 key={item.name}
@@ -76,7 +75,7 @@ const Sidebar = () => {
                     : 'text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800'
                 }`}
               >
-                <item.icon className="text-xl flex-shrink-0" />
+                <item.icon className="flex-shrink-0 text-xl" />
                 {!isCollapsed && (
                   <span className="ml-3 font-medium truncate">{item.name}</span>
                 )}
@@ -87,7 +86,7 @@ const Sidebar = () => {
 
         <div className="p-3 border-t border-slate-200 dark:border-slate-700">
           <button className="flex items-center w-full px-3 py-2.5 rounded-lg text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">
-            <FiLogOut className="text-xl flex-shrink-0" />
+            <FiLogOut className="flex-shrink-0 text-xl" />
             {!isCollapsed && <span className="ml-3 font-medium">Logout</span>}
           </button>
         </div>

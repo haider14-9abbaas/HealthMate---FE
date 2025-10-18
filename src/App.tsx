@@ -9,7 +9,6 @@ import UploadReport from './pages/UploadReport';
 import ViewReport from './pages/ViewReport';
 import AddVitals from './pages/AddVitals';
 import Timeline from './pages/Timeline';
-import Profile from './pages/Profile';
 import "./styles/index.css"
 
 function App() {
@@ -25,7 +24,6 @@ function App() {
           <Route path="/report" element={<ViewReport />} />
           <Route path="/vitals" element={<AddVitals />} />
           <Route path="/timeline" element={<Timeline />} />
-          <Route path="/profile" element={<Profile />} />
         </Routes>
       </AnimatePresence>
     </Router>

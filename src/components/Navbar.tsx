@@ -31,19 +31,19 @@
 //       initial={{ y: -100 }}
 //       animate={{ y: 0 }}
 //       transition={{ duration: 0.5, ease: 'easeOut' }}
-//       className="sticky top-0 z-50 bg-white/80 dark:bg-slate-900/80 backdrop-blur-md border-b border-slate-200 dark:border-slate-700"
+//       className="sticky top-0 z-50 border-b bg-white/80 dark:bg-slate-900/80 backdrop-blur-md border-slate-200 dark:border-slate-700"
 //     >
-//       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-//         <div className="flex justify-between items-center h-16">
-//           <Link to="/" className="flex items-center space-x-3 gap-4">
-//             <div className="w-10 h-10 rounded-lg bg-gradient-to-br from-blue-500 to-emerald-500 flex items-center justify-center">
-//               <span className="text-white font-bold text-xl">M</span>
+//       <div className="container px-4 mx-auto sm:px-6 lg:px-8">
+//         <div className="flex items-center justify-between h-16">
+//           <Link to="/" className="flex items-center gap-4 space-x-3">
+//             <div className="flex items-center justify-center w-10 h-10 rounded-lg bg-gradient-to-br from-blue-500 to-emerald-500">
+//               <span className="text-xl font-bold text-white">M</span>
 //             </div>
 //             <span className="text-xl font-bold text-slate-900 dark:text-white">MediAI</span>
 //           </Link>
 
 //           {/* Desktop Navigation */}
-//           <div className="hidden md:flex items-center space-x-8">
+//           <div className="items-center hidden space-x-8 md:flex">
 //             {navLinks.map((link) => (
 //               <Link
 //                 key={link.name}
@@ -63,16 +63,16 @@
 //           <div className="flex items-center space-x-4">
 //             {isAuth ? (
 //               <>
-//                 <button className="p-2 rounded-full hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">
+//                 <button className="p-2 transition-colors rounded-full hover:bg-slate-100 dark:hover:bg-slate-800">
 //                   <FiSearch className="text-slate-600 dark:text-slate-300" />
 //                 </button>
-//                 <button className="p-2 rounded-full hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors relative">
+//                 <button className="relative p-2 transition-colors rounded-full hover:bg-slate-100 dark:hover:bg-slate-800">
 //                   <FiBell className="text-slate-600 dark:text-slate-300" />
-//                   <span className="absolute top-2 right-2 w-2 h-2 bg-red-500 rounded-full"></span>
+//                   <span className="absolute w-2 h-2 bg-red-500 rounded-full top-2 right-2"></span>
 //                 </button>
 //                 <button
 //                   onClick={toggleTheme}
-//                   className="p-2 rounded-full hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors"
+//                   className="p-2 transition-colors rounded-full hover:bg-slate-100 dark:hover:bg-slate-800"
 //                 >
 //                   {theme === 'light' ? (
 //                     <FiMoon className="text-slate-600 dark:text-slate-300" />
@@ -80,9 +80,9 @@
 //                     <FiSun className="text-slate-600 dark:text-slate-300" />
 //                   )}
 //                 </button>
-//                 <div className="hidden md:flex items-center space-x-3 cursor-pointer">
-//                   <div className="w-8 h-8 rounded-full bg-gradient-to-br from-blue-500 to-emerald-500 flex items-center justify-center">
-//                     <FiUser className="text-white text-sm" />
+//                 <div className="items-center hidden space-x-3 cursor-pointer md:flex">
+//                   <div className="flex items-center justify-center w-8 h-8 rounded-full bg-gradient-to-br from-blue-500 to-emerald-500">
+//                     <FiUser className="text-sm text-white" />
 //                   </div>
 //                   <span className="text-sm font-medium text-slate-700 dark:text-slate-300">John Doe</span>
 //                 </div>
@@ -91,7 +91,7 @@
 //               <>
 //                 <button
 //                   onClick={toggleTheme}
-//                   className="p-2 rounded-full hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors"
+//                   className="p-2 transition-colors rounded-full hover:bg-slate-100 dark:hover:bg-slate-800"
 //                 >
 //                   {theme === 'light' ? (
 //                     <FiMoon className="text-slate-600 dark:text-slate-300" />
@@ -101,13 +101,13 @@
 //                 </button>
 //                 <Link
 //                   to="/login"
-//                   className="hidden md:block px-5 py-2 rounded-lg font-medium text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors"
+//                   className="hidden px-5 py-2 font-medium transition-colors rounded-lg md:block text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800"
 //                 >
 //                   Login
 //                 </Link>
 //                 <Link
 //                   to="/signup"
-//                   className="hidden md:block px-6 py-2 rounded-lg font-medium bg-gradient-to-r from-blue-500 to-emerald-500 text-white hover:opacity-90 transition-opacity"
+//                   className="hidden px-6 py-2 font-medium text-white transition-opacity rounded-lg md:block bg-gradient-to-r from-blue-500 to-emerald-500 hover:opacity-90"
 //                 >
 //                   Get Started
 //                 </Link>
@@ -116,13 +116,13 @@
 
 //             {/* Mobile menu button */}
 //             <button
-//               className="md:hidden p-2 rounded-lg"
+//               className="p-2 rounded-lg md:hidden"
 //               onClick={() => setIsOpen(!isOpen)}
 //             >
 //               {isOpen ? (
-//                 <FiX className="text-slate-600 dark:text-slate-300 text-xl" />
+//                 <FiX className="text-xl text-slate-600 dark:text-slate-300" />
 //               ) : (
-//                 <FiMenu className="text-slate-600 dark:text-slate-300 text-xl" />
+//                 <FiMenu className="text-xl text-slate-600 dark:text-slate-300" />
 //               )}
 //             </button>
 //           </div>
@@ -135,9 +135,9 @@
 //           initial={{ opacity: 0, height: 0 }}
 //           animate={{ opacity: 1, height: 'auto' }}
 //           exit={{ opacity: 0, height: 0 }}
-//           className="md:hidden bg-white dark:bg-slate-900 border-t border-slate-200 dark:border-slate-700"
+//           className="bg-white border-t md:hidden dark:bg-slate-900 border-slate-200 dark:border-slate-700"
 //         >
-//           <div className="container mx-auto px-4 py-6 flex flex-col space-y-6">
+//           <div className="container flex flex-col px-4 py-6 mx-auto space-y-6">
 //             {navLinks.map((link) => (
 //               <Link
 //                 key={link.name}
@@ -156,14 +156,14 @@
 //               <>
 //                 <Link
 //                   to="/login"
-//                   className="font-medium text-lg text-slate-600 dark:text-slate-300"
+//                   className="text-lg font-medium text-slate-600 dark:text-slate-300"
 //                   onClick={() => setIsOpen(false)}
 //                 >
 //                   Login
 //                 </Link>
 //                 <Link
 //                   to="/signup"
-//                   className="font-medium text-lg text-blue-600 dark:text-blue-400"
+//                   className="text-lg font-medium text-blue-600 dark:text-blue-400"
 //                   onClick={() => setIsOpen(false)}
 //                 >
 //                   Get Started
@@ -198,7 +198,6 @@ const Navbar = ({ isAuth = false }: NavbarProps) => {
     ? [
         { name: 'Dashboard', path: '/dashboard' },
         { name: 'Timeline', path: '/timeline' },
-        { name: 'Profile', path: '/profile' },
       ]
     : [
         { name: 'Home', path: '/' },
@@ -211,23 +210,23 @@ const Navbar = ({ isAuth = false }: NavbarProps) => {
       initial={{ y: -100 }}
       animate={{ y: 0 }}
       transition={{ duration: 0.5, ease: 'easeOut' }}
-      className="sticky top-0 z-50 bg-white/80 dark:bg-slate-900/80 backdrop-blur-md border-b border-slate-200 dark:border-slate-700"
+      className="sticky top-0 z-50 border-b bg-white/80 dark:bg-slate-900/80 backdrop-blur-md border-slate-200 dark:border-slate-700"
     >
-      <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex justify-between items-center h-16 md:h-20">
+      <div className="container px-4 mx-auto sm:px-6 lg:px-8">
+        <div className="flex items-center justify-between h-16 md:h-20">
           
           {/* Logo */}
           <Link to="/" className="flex items-center gap-3 md:gap-4">
-            <div className="w-10 h-10 md:w-12 md:h-12 rounded-lg bg-gradient-to-br from-blue-500 to-emerald-500 flex items-center justify-center">
-              <span className="text-white font-bold text-xl md:text-2xl">M</span>
+            <div className="flex items-center justify-center w-10 h-10 rounded-lg md:w-12 md:h-12 bg-gradient-to-br from-blue-500 to-emerald-500">
+              <span className="text-xl font-bold text-white md:text-2xl">M</span>
             </div>
-            <span className="text-lg md:text-xl font-bold text-slate-900 dark:text-white tracking-wide">
+            <span className="text-lg font-bold tracking-wide md:text-xl text-slate-900 dark:text-white">
               MediAI
             </span>
           </Link>
 
           {/* Desktop Navigation */}
-          <div className="hidden md:flex items-center space-x-10">
+          <div className="items-center hidden space-x-10 md:flex">
             {navLinks.map((link) => (
               <Link
                 key={link.name}
@@ -248,28 +247,28 @@ const Navbar = ({ isAuth = false }: NavbarProps) => {
           <div className="flex items-center gap-3 sm:gap-4 md:gap-6">
             {isAuth ? (
               <>
-                <button className="p-2 rounded-full hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">
-                  <FiSearch className="text-slate-600 dark:text-slate-300 text-lg" />
+                <button className="p-2 transition-colors rounded-full hover:bg-slate-100 dark:hover:bg-slate-800">
+                  <FiSearch className="text-lg text-slate-600 dark:text-slate-300" />
                 </button>
-                <button className="p-2 rounded-full hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors relative">
-                  <FiBell className="text-slate-600 dark:text-slate-300 text-lg" />
+                <button className="relative p-2 transition-colors rounded-full hover:bg-slate-100 dark:hover:bg-slate-800">
+                  <FiBell className="text-lg text-slate-600 dark:text-slate-300" />
                   <span className="absolute top-1.5 right-1.5 w-2 h-2 bg-red-500 rounded-full"></span>
                 </button>
                 <button
                   onClick={toggleTheme}
-                  className="p-2 rounded-full hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors"
+                  className="p-2 transition-colors rounded-full hover:bg-slate-100 dark:hover:bg-slate-800"
                 >
                   {theme === 'light' ? (
-                    <FiMoon className="text-slate-600 dark:text-slate-300 text-lg" />
+                    <FiMoon className="text-lg text-slate-600 dark:text-slate-300" />
                   ) : (
-                    <FiSun className="text-slate-600 dark:text-slate-300 text-lg" />
+                    <FiSun className="text-lg text-slate-600 dark:text-slate-300" />
                   )}
                 </button>
-                <div className="hidden md:flex items-center gap-3 cursor-pointer">
-                  <div className="w-8 h-8 md:w-9 md:h-9 rounded-full bg-gradient-to-br from-blue-500 to-emerald-500 flex items-center justify-center">
-                    <FiUser className="text-white text-sm" />
+                <div className="items-center hidden gap-3 cursor-pointer md:flex">
+                  <div className="flex items-center justify-center w-8 h-8 rounded-full md:w-9 md:h-9 bg-gradient-to-br from-blue-500 to-emerald-500">
+                    <FiUser className="text-sm text-white" />
                   </div>
-                  <span className="text-sm md:text-base font-medium text-slate-700 dark:text-slate-300">
+                  <span className="text-sm font-medium md:text-base text-slate-700 dark:text-slate-300">
                     John Doe
                   </span>
                 </div>
@@ -278,23 +277,23 @@ const Navbar = ({ isAuth = false }: NavbarProps) => {
               <>
                 <button
                   onClick={toggleTheme}
-                  className="p-2 rounded-full hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors"
+                  className="p-2 transition-colors rounded-full hover:bg-slate-100 dark:hover:bg-slate-800"
                 >
                   {theme === 'light' ? (
-                    <FiMoon className="text-slate-600 dark:text-slate-300 text-lg" />
+                    <FiMoon className="text-lg text-slate-600 dark:text-slate-300" />
                   ) : (
-                    <FiSun className="text-slate-600 dark:text-slate-300 text-lg" />
+                    <FiSun className="text-lg text-slate-600 dark:text-slate-300" />
                   )}
                 </button>
                 <Link
                   to="/login"
-                  className="hidden md:block px-5 py-2 rounded-lg font-medium text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors"
+                  className="hidden px-5 py-2 font-medium transition-colors rounded-lg md:block text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800"
                 >
                   Login
                 </Link>
                 <Link
                   to="/signup"
-                  className="hidden p-4 md:block px-6 py-2 rounded-lg font-medium bg-gradient-to-r from-blue-500 to-emerald-500 text-white hover:opacity-90 transition-opacity"
+                  className="hidden p-4 px-6 py-2 font-medium text-white transition-opacity rounded-lg md:block bg-gradient-to-r from-blue-500 to-emerald-500 hover:opacity-90"
                 >
                   Get Started
                 </Link>
@@ -303,13 +302,13 @@ const Navbar = ({ isAuth = false }: NavbarProps) => {
 
             {/* Mobile Menu Button */}
             <button
-              className="md:hidden p-2 rounded-lg focus:outline-none hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors"
+              className="p-2 transition-colors rounded-lg md:hidden focus:outline-none hover:bg-slate-100 dark:hover:bg-slate-800"
               onClick={() => setIsOpen(!isOpen)}
             >
               {isOpen ? (
-                <FiX className="text-slate-600 dark:text-slate-300 text-2xl" />
+                <FiX className="text-2xl text-slate-600 dark:text-slate-300" />
               ) : (
-                <FiMenu className="text-slate-600 dark:text-slate-300 text-2xl" />
+                <FiMenu className="text-2xl text-slate-600 dark:text-slate-300" />
               )}
             </button>
           </div>
@@ -322,9 +321,9 @@ const Navbar = ({ isAuth = false }: NavbarProps) => {
           initial={{ opacity: 0, height: 0 }}
           animate={{ opacity: 1, height: 'auto' }}
           exit={{ opacity: 0, height: 0 }}
-          className="md:hidden bg-white dark:bg-slate-900 border-t border-slate-200 dark:border-slate-700"
+          className="bg-white border-t md:hidden dark:bg-slate-900 border-slate-200 dark:border-slate-700"
         >
-          <div className="container mx-auto px-6 py-6 flex flex-col space-y-5">
+          <div className="container flex flex-col px-6 py-6 mx-auto space-y-5">
             {navLinks.map((link) => (
               <Link
                 key={link.name}
@@ -343,14 +342,14 @@ const Navbar = ({ isAuth = false }: NavbarProps) => {
               <>
                 <Link
                   to="/login"
-                  className="font-medium text-base text-slate-600 dark:text-slate-300 hover:text-blue-500 dark:hover:text-blue-400"
+                  className="text-base font-medium text-slate-600 dark:text-slate-300 hover:text-blue-500 dark:hover:text-blue-400"
                   onClick={() => setIsOpen(false)}
                 >
                   Login
                 </Link>
                 <Link
                   to="/signup"
-                  className="font-medium text-base text-white bg-gradient-to-r from-blue-500 to-emerald-500 py-2 rounded-lg text-center hover:opacity-90 transition-opacity"
+                  className="py-2 text-base font-medium text-center text-white transition-opacity rounded-lg bg-gradient-to-r from-blue-500 to-emerald-500 hover:opacity-90"
                   onClick={() => setIsOpen(false)}
                 >
                   Get Started
